@@ -25,14 +25,15 @@
 ---
 
 ## 📫 Contact Me
-- 📧 wafoualid@gmail.com  
+- 📧 wafiwaliid@gmail.com  
 - 🌍 Morocco  
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats moi
 ![Stats](https://github-readme-stats.vercel.app/api?username=ouafyoualid&show_icons=true&theme=radical)
-
+## 📊 linkedin Stats oualid ouafy
+![Stats](https://www.linkedin.com/in/oualid-ouafy-a1b533187?originalSubdomain=ma)
 ---
 
 ⭐ Don't forget to follow me!
